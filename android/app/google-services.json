@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "562195947311",
+    "project_id": "video-conference-app-84ffd",
+    "storage_bucket": "video-conference-app-84ffd.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:562195947311:android:e58218a7ab1b3823d80bda",
+        "android_client_info": {
+          "package_name": "com.example.video_conference_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "562195947311-jg8qoh9jt8ge7j2oa1pl9e38plfar3au.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.video_conference_app",
+            "certificate_hash": "12a9dd44a382a2d2ef118b17669ed88038c17bb5"
+          }
+        },
+        {
+          "client_id": "562195947311-0urmtl5k3ion9ilnh66iooorc9nl0p6m.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAiqauS3pZ1gUGj_FQBr9SmnCheM3z1B_I"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "562195947311-0urmtl5k3ion9ilnh66iooorc9nl0p6m.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "562195947311-4edqdmn13fniji0u46nr6qgurknplirn.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.videoConferenceApp"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
